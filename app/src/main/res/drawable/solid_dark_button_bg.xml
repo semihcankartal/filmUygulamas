@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Basılı durum (Pressed state) -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp"/>
+            <solid android:color="@color/white"/>
+        </shape>
+    </item>
+    <!-- Varsayılan durum (Default state) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp"/>
+            <solid android:color="#FFA500"/> <!-- Tamamen opak koyu gri/siyah -->
+        </shape>
+    </item>
+</selector>

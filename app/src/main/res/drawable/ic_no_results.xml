@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer Circle -->
+    <path
+        android:fillColor="#2A2D3E"
+        android:pathData="M60,10C32.39,10 10,32.39 10,60s22.39,50 50,50 50,-22.39 50,-50S87.61,10 60,10z" />
+
+    <!-- Movie Clapper Base -->
+    <path
+        android:fillColor="#8E8E93"
+        android:pathData="M40,45h40v25H40z" />
+
+    <!-- Clapper Top -->
+    <path
+        android:fillColor="#6C6C70"
+        android:pathData="M40,40h40v5H40z" />
+
+    <!-- Clapper Stripes -->
+    <path
+        android:fillColor="#A0A0A5"
+        android:pathData="M45,40h5l-2,5h-5z" />
+    <path
+        android:fillColor="#A0A0A5"
+        android:pathData="M55,40h5l-2,5h-5z" />
+    <path
+        android:fillColor="#A0A0A5"
+        android:pathData="M65,40h5l-2,5h-5z" />
+
+    <!-- X Mark -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="3"
+        android:pathData="M68,68L82,82" />
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="3"
+        android:pathData="M82,68L68,82" />
+
+</vector>
